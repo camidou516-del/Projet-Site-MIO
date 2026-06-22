@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Actualités de la filière MIO</title>
+    <meta name="description" content="Retrouvez les dernières actualités de la filière MIO : événements, partenariats et réalisations de nos étudiants." />
+    <meta name="keywords" content="MIO, actualités, événements, partenariats, hackathon" />
+    <meta name="author" content="Filière MIO" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.filiere-mio.sn/actualites.html" />
+    <meta property="og:title" content="Actualités de la filière MIO" />
+    <meta property="og:description" content="Retrouvez les dernières actualités de la filière MIO : événements, partenariats et réalisations de nos étudiants." />
+    <meta property="og:image" content="https://www.filiere-mio.sn/og-image.png" />
+    <meta property="og:locale" content="fr_SN" />
+    <meta property="og:site_name" content="Filière MIO" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Actualités de la filière MIO" />
+    <meta name="twitter:description" content="Retrouvez les dernières actualités de la filière MIO : événements, partenariats et réalisations de nos étudiants." />
+    <meta name="twitter:image" content="https://www.filiere-mio.sn/og-image.png" />
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://www.filiere-mio.sn/actualites.html" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/actualites.css" /> 
+  </head>
+  <body>
+
+    <div id="page-loader" class="page-loader" role="status" aria-label="Chargement en cours">
+      <div class="page-loader__inner">
+        <img src="assets/LOGO_MIO-removebg-preview.png" alt="" class="page-loader__logo" width="80" height="80" aria-hidden="true" />
+        <span class="page-loader__bar"><span class="page-loader__fill"></span></span>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+
+    <header class="site-header" id="site-header">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav__logo" aria-label="Filière MIO — retour à l'accueil">
+          <img src="assets/LOGO_MIO-removebg-preview.png" alt="Amicale des étudiants — Management Informatisé des Organisations (MIO)" class="nav__logo-img" width="100" height="100" />
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav__toggle" aria-hidden="true" />
+        <label for="nav-toggle" class="nav__hamburger" aria-label="Ouvrir le menu">
+          <span class="nav__hamburger-bar"></span>
+          <span class="nav__hamburger-bar"></span>
+          <span class="nav__hamburger-bar"></span>
+        </label>
+
+        <ul class="nav__menu" role="list">
+          <li><a href="index.html" class="nav__link" data-section="accueil">Accueil</a></li>
+          <li><a href="filiere.html" class="nav__link" data-section="filiere">La filière</a></li>
+          <li><a href="programme.html" class="nav__link" data-section="programme">Programme</a></li>
+          <li><a href="equipe.html" class="nav__link" data-section="equipe">Équipe pédagogique</a></li>
+          <li><a href="actualites.html" class="nav__link" data-section="actualites">Actualités</a></li>
+          <li><a href="galerie.html" class="nav__link" data-section="galerie">Galerie</a></li>
+          <li><a href="partenariats.html" class="nav__link" data-section="partenariats">Partenariats/Stages</a></li>
+          <li><a href="faq.html" class="nav__link" data-section="faq">FAQ</a></li>
+          <li><a href="contact.html" class="nav__link" data-section="contact">Contact</a></li>
+        </ul>
+
+        <button
+          id="dark-mode-toggle"
+          class="dark-mode-toggle"
+          type="button"
+          aria-label="Activer le mode sombre"
+          aria-pressed="false"
+          title="Basculer le thème"
+        >
+          <svg class="dark-mode-toggle__icon dark-mode-toggle__icon--sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="dark-mode-toggle__icon dark-mode-toggle__icon--moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="section section--hero" aria-labelledby="page-heading">
+        <div class="hero__decoration" aria-hidden="true"></div>
+        <div class="container hero__container">
+          <div class="hero__content">
+            <h1 id="page-heading" class="hero__title">Actualités de la filière</h1>
+            <p class="hero__subtitle">Suivez les événements, les innovations et les partenariats au cœur du programme MIO.</p>
+            <div class="hero__actions">
+              <a href="contact.html" class="btn btn--primary">Nous contacter</a>
+              <a href="filiere.html" class="btn btn--outline">Découvrir la filière</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── 2 & 3. FILTRES + GRILLE ── -->
+      <section class="section actu-section" aria-labelledby="actu-list-heading">
+        <div class="container">
+          <h2 id="actu-list-heading" class="visually-hidden">Liste des actualités</h2>
+
+          <!-- Filtres -->
+          <div class="actu-filters" role="group" aria-label="Filtrer les actualités par catégorie">
+            <button type="button" class="actu-filter actu-filter--active" data-filter="tous" aria-pressed="true">
+              Tous
+              <span class="actu-filter__count" id="count-tous">9</span>
+            </button>
+            <button type="button" class="actu-filter" data-filter="evenement" aria-pressed="false">
+              Événements
+              <span class="actu-filter__count" id="count-evenement">3</span>
+            </button>
+            <button type="button" class="actu-filter" data-filter="resultats" aria-pressed="false">
+              Résultats
+              <span class="actu-filter__count" id="count-resultats">2</span>
+            </button>
+            <button type="button" class="actu-filter" data-filter="partenariat" aria-pressed="false">
+              Partenariats
+              <span class="actu-filter__count" id="count-partenariat">2</span>
+            </button>
+            <button type="button" class="actu-filter" data-filter="vie-etudiante" aria-pressed="false">
+              Vie étudiante
+              <span class="actu-filter__count" id="count-vie-etudiante">2</span>
+            </button>
+          </div>
+
+          <!-- Message vide (caché par défaut) -->
+          <p class="actu-empty" id="actu-empty" hidden role="status" aria-live="polite">
+            Aucune actualité dans cette catégorie pour le moment.
+          </p>
+
+          <!-- Grille -->
+          <ul class="actu-grid" id="actu-grid" role="list" aria-live="polite" aria-label="Actualités filtrées">
+
+            <!-- 1 — Événement -->
+            <li class="actu-item" data-category="evenement">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--event" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M6 18h36M16 6v4M32 6v4"/><circle cx="24" cy="30" r="5"/><path d="M22 30h4M24 28v4"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-03-15">15 mars 2025</time>
+                    <span class="actu-card__badge actu-card__badge--event">Événement</span>
+                  </div>
+                  <h3 class="actu-card__title">Journée portes ouvertes : venez découvrir la filière MIO</h3>
+                  <p class="actu-card__excerpt">Visites des salles, échanges avec l'équipe pédagogique et témoignages d'étudiants : une matinée dédiée à votre orientation et à vos questions sur les débouchés.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Journée portes ouvertes">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 2 — Résultats -->
+            <li class="actu-item" data-category="resultats">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--results" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l4.5 9.1L39 16.6l-7.5 7.3 1.8 10.3L24 29.1l-9.3 5.1 1.8-10.3L9 16.6l10.5-1.5L24 6z"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-03-03">3 mars 2025</time>
+                    <span class="actu-card__badge actu-card__badge--results">Résultats</span>
+                  </div>
+                  <h3 class="actu-card__title">Hackathon MIO 2025 : un projet d'assistant décisionnel primé</h3>
+                  <p class="actu-card__excerpt">Pendant 48 heures, les équipes ont prototypé des solutions autour des données métiers. Le jury a récompensé l'équipe FinSight pour son tableau de bord IA appliqué à la gestion budgétaire.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Hackathon MIO 2025">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 3 — Partenariat -->
+            <li class="actu-item" data-category="partenariat">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--partner" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 30c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="24" cy="20" r="5"/><path d="M8 38c0-5 3.8-9 10-10"/><path d="M40 38c0-5-3.8-9-10-10"/><circle cx="10" cy="18" r="4"/><circle cx="38" cy="18" r="4"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-02-22">22 février 2025</time>
+                    <span class="actu-card__badge actu-card__badge--partner">Partenariat</span>
+                  </div>
+                  <h3 class="actu-card__title">Nouveau partenariat avec un éditeur de solutions ERP</h3>
+                  <p class="actu-card__excerpt">Les étudiants de L2 et L3 accèdent désormais à une plateforme pédagogique dédiée avec des études de cas inspirées du terrain et la possibilité de passer des certifications reconnues.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Partenariat ERP">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 4 — Vie étudiante -->
+            <li class="actu-item" data-category="vie-etudiante">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--student" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 10L6 20l18 10 18-10-18-10z"/><path d="M6 20v12"/><path d="M12 23v10c0 2.8 5.4 5 12 5s12-2.2 12-5V23"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-02-10">10 février 2025</time>
+                    <span class="actu-card__badge actu-card__badge--student">Vie étudiante</span>
+                  </div>
+                  <h3 class="actu-card__title">Les étudiants MIO remportent le concours inter-facultés de gestion de projet</h3>
+                  <p class="actu-card__excerpt">L'équipe de L3 a décroché la première place du concours inter-facultés organisé par l'université. Leur projet de digitalisation d'une PME locale a convaincu les jurés par sa pertinence et son réalisme.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Concours inter-facultés">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 5 — Événement -->
+            <li class="actu-item" data-category="evenement">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--event" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="36" height="32" rx="3"/><path d="M6 18h36M16 6v4M32 6v4"/><path d="M14 28h20M14 34h12"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-02-05">5 février 2025</time>
+                    <span class="actu-card__badge actu-card__badge--event">Événement</span>
+                  </div>
+                  <h3 class="actu-card__title">Forum recruteurs MIO : 12 entreprises au rendez-vous</h3>
+                  <p class="actu-card__excerpt">La deuxième édition du forum recruteurs de la filière MIO a accueilli douze entreprises partenaires pour des sessions de networking, de présentations métiers et d'entretiens découverte avec les étudiants de L2 et L3.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Forum recruteurs">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 6 — Résultats -->
+            <li class="actu-item" data-category="resultats">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--results" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 36V22l14-8 14 8v14"/><rect x="18" y="28" width="12" height="8"/><path d="M24 20v4"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-01-28">28 janvier 2025</time>
+                    <span class="actu-card__badge actu-card__badge--results">Résultats</span>
+                  </div>
+                  <h3 class="actu-card__title">Taux d'insertion 2024 : 96 % des diplômés MIO en poste en moins de 6 mois</h3>
+                  <p class="actu-card__excerpt">Le bilan annuel confirme l'excellence du positionnement de la filière MIO sur le marché de l'emploi. Les secteurs télécoms, banque et conseil concentrent plus de 70 % des premiers postes.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Taux d'insertion 2024">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 7 — Partenariat -->
+            <li class="actu-item" data-category="partenariat">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--partner" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 24h16M24 16v16"/><rect x="6" y="6" width="36" height="36" rx="4"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-01-20">20 janvier 2025</time>
+                    <span class="actu-card__badge actu-card__badge--partner">Partenariat</span>
+                  </div>
+                  <h3 class="actu-card__title">MIO signe une convention de stage avec Orange et Sonatel</h3>
+                  <p class="actu-card__excerpt">Une convention cadre garantit désormais 10 places de stage annuelles réparties entre Orange Sénégal et Sonatel. Les étudiants bénéficieront d'un suivi renforcé par un tuteur entreprise dédié.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Convention Orange Sonatel">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 8 — Vie étudiante -->
+            <li class="actu-item" data-category="vie-etudiante">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--student" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="16" r="8"/><path d="M10 40c0-7.7 6.3-14 14-14s14 6.3 14 14"/><path d="M30 26l4 4-4 4"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-01-14">14 janvier 2025</time>
+                    <span class="actu-card__badge actu-card__badge--student">Vie étudiante</span>
+                  </div>
+                  <h3 class="actu-card__title">Rentrée 2025 : accueil de la nouvelle promotion MIO</h3>
+                  <p class="actu-card__excerpt">La promotion 2025 de la filière MIO a été officiellement accueillie lors d'une cérémonie de rentrée. Au programme : présentation de l'équipe pédagogique, visite du campus et remise des kits de bienvenue.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Rentrée 2025">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+            <!-- 9 — Événement -->
+            <li class="actu-item" data-category="evenement">
+              <article class="actu-card" data-reveal>
+                <div class="actu-card__img actu-card__img--event" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="M24 14v10l6 4"/></svg>
+                </div>
+                <div class="actu-card__body">
+                  <div class="actu-card__meta">
+                    <time class="actu-card__date" datetime="2025-01-07">7 janvier 2025</time>
+                    <span class="actu-card__badge actu-card__badge--event">Événement</span>
+                  </div>
+                  <h3 class="actu-card__title">Conférence "IA &amp; management" : retour sur une soirée inspirante</h3>
+                  <p class="actu-card__excerpt">La filière MIO a organisé une conférence réunissant experts IA, managers et étudiants autour des mutations du travail à l'ère de l'intelligence artificielle. Plus de 150 participants ont assisté à cet événement.</p>
+                  <a href="actualites.html" class="actu-card__link" aria-label="Lire la suite : Conférence IA et management">Lire la suite <span aria-hidden="true">→</span></a>
+                </div>
+              </article>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+      <!-- ── 4. NEWSLETTER ── -->
+      <section class="section section--alt newsletter" aria-labelledby="newsletter-heading">
+        <div class="container">
+          <div class="newsletter__inner">
+            <div class="newsletter__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="10" width="36" height="28" rx="3"/>
+                <path d="M6 14l18 13 18-13"/>
+                <path d="M30 28l8 8M18 28l-8 8"/>
+              </svg>
+            </div>
+            <h2 id="newsletter-heading" class="newsletter__title">Restez informé des actualités MIO</h2>
+            <p class="newsletter__desc">Inscrivez-vous à notre newsletter pour recevoir en avant-première les événements, résultats et opportunités de la filière.</p>
+            <form
+              id="newsletter-form"
+              class="newsletter__form"
+              novalidate
+              aria-label="Formulaire d'inscription à la newsletter"
+            >
+              <div class="newsletter__field">
+                <label class="visually-hidden" for="newsletter-email">Votre adresse email</label>
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  name="email"
+                  class="newsletter__input"
+                  placeholder="votre@email.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="newsletter-error"
+                />
+                <button type="submit" class="newsletter__btn">
+                  S'abonner
+                  <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+                </button>
+              </div>
+              <p class="newsletter__error" id="newsletter-error" role="alert" aria-live="polite"></p>
+            </form>
+            <div class="newsletter__success" id="newsletter-success" hidden role="status" aria-live="polite">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span>Inscription confirmée ! Merci de rejoindre la communauté MIO.</span>
+            </div>
+            <p class="newsletter__mention">Pas de spam. Désinscription possible à tout moment.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container site-footer__inner">
+        <div class="site-footer__top">
+          <a href="index.html" class="site-footer__brand" aria-label="Filière MIO — retour en haut">
+            <img src="assets/LOGO UASZ.jpeg" alt="Amicale des étudiants — Management Informatisé des Organisations (MIO)" class="site-footer__brand-img" width="40" height="40" />
+          </a>
+          <nav class="site-footer__nav" aria-label="Liens rapides du pied de page">
+            <ul class="site-footer__links" role="list">
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="filiere.html">La filière</a></li>
+              <li><a href="programme.html">Programme</a></li>
+              <li><a href="equipe.html">Équipe pédagogique</a></li>
+              <li><a href="actualites.html">Actualités</a></li>
+              <li><a href="partenariats.html">Partenariats/Stages</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+          <ul class="site-footer__social" aria-label="Réseaux sociaux" role="list">
+            <li>
+              <a href="#" class="site-footer__social-link" aria-label="Suivre la filière MIO sur Facebook">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="site-footer__social-link" aria-label="Suivre la filière MIO sur LinkedIn">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="site-footer__social-link" aria-label="Suivre la filière MIO sur Instagram">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <p class="site-footer__copy">© 2026 Filière MIO—Crée par <span class="footer__brand">Bytechbusiness</span>—Tous droits réservés</p>
+      </div>
+    </footer>
+
+    <button
+      id="back-to-top"
+      class="back-to-top"
+      type="button"
+      aria-label="Retour en haut de page"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 15l-6-6-6 6"/>
+      </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/actualites.js"></script>   
+  </body>
+</html>
