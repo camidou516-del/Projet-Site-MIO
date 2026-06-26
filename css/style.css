@@ -395,6 +395,27 @@
     box-shadow: 0 0 0 1px rgba(26, 26, 110, 0.06);
     transition: opacity var(--transition), transform var(--transition), box-shadow var(--transition);
   }
+
+  .qui__layout .qui__photo-placeholder .about__logo {
+    width: min(16rem, 70vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: var(--color-white, #ffffff);
+    box-shadow: 0 10px 30px rgba(26, 26, 110, 0.12);
+    border: 1px solid rgba(26, 26, 110, 0.08);
+  }
+
+  .qui__layout .qui__photo-placeholder .about__logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+  }
   
   .nav__logo:hover .nav__logo-img,
   .nav__logo:focus-visible .nav__logo-img {
